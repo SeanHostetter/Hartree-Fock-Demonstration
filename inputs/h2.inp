@@ -1,0 +1,14 @@
+# H2 at equilibrium bond length (0.74 A)
+basis = 6-31g
+unit = Angstrom
+charge = 0
+spin = 0
+
+orbital = 1
+plot_density = false
+isovalue = 0.04
+grid_size = 60
+
+geom:
+H  0.00000  0.00000  0.00000
+H  0.00000  0.00000  0.74000

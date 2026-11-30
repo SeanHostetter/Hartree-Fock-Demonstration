@@ -1,0 +1,15 @@
+# Water molecule at equilibrium geometry
+basis = 6-31g
+unit = Angstrom
+charge = 0
+spin = 0
+
+orbital = 3
+plot_density = true
+isovalue = 0.04
+grid_size = 60
+
+geom:
+O  0.00000  0.00000  0.00000
+H  0.00000  0.75690  0.58580
+H  0.00000 -0.75690  0.58580
