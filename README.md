@@ -48,3 +48,5 @@ O  0.00000  0.00000  0.00000
 H  0.00000  0.75690  0.58580
 H  0.00000 -0.75690  0.58580
 ```
+
+See [docs/](docs/Hartree_Fock_Presentation.pdf) for the more detailed derivation.
